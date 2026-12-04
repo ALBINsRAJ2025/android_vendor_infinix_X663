@@ -29,6 +29,16 @@
 - **Compilation**: **Build completed successfully** (`lineage-19.1` compiles cleanly to flashable zip via `mka bacon`).
 - **Boot Status**: **Stuck at splash screen** (device reaches the initial Infinix boot splash logo, currently under active bring-up / early init debugging).
 
+## SELinux policy inputs
+
+The extracted files under `proprietary/etc/selinux/` are retained as stock
+references for the device tree's CIL converter and regression tests. The
+vendor makefile excludes that entire directory from image copies, including
+the stock `vendor_sepolicy.cil` and precompiled policy. The device tree's
+`BOARD_VENDOR_SEPOLICY_DIRS` sources own the source-compiled vendor policy and
+its contexts; `device.mk` disables use of a precompiled policy. The independent
+stock ODM policy is handled by the device tree.
+
 ## 🔨 Build
 
 Build with the official LineageOS guide, cloning the device and vendor repositories into the source tree:

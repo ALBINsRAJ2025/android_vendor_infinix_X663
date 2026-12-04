@@ -44,6 +44,15 @@ class StockPayloadContractTest(unittest.TestCase):
         for relative in required:
             self.assertIn(relative, listing)
 
+    def test_stock_selinux_payload_is_not_copied_into_vendor_image(self):
+        makefile = (VENDOR / "X663-vendor.mk").read_text()
+        self.assertIn(
+            "vendor/infinix/X663/proprietary/etc/selinux/%",
+            makefile,
+            "the complete extracted SELinux payload must remain a conversion "
+            "reference, not a product copy",
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

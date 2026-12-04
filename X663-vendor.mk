@@ -25,16 +25,7 @@ PRODUCT_COPY_FILES += \
         vendor/infinix/X663/proprietary/odm/etc/passwd:% \
         vendor/infinix/X663/proprietary/odm/etc/group:% \
         vendor/infinix/X663/proprietary/etc/vintf/% \
-        vendor/infinix/X663/proprietary/etc/selinux/precompiled_sepolicy:% \
-        vendor/infinix/X663/proprietary/etc/selinux/precompiled_sepolicy.% \
-        vendor/infinix/X663/proprietary/etc/selinux/vendor_sepolicy.cil:% \
-        vendor/infinix/X663/proprietary/etc/selinux/vendor_file_contexts:% \
-        vendor/infinix/X663/proprietary/etc/selinux/vendor_property_contexts:% \
-        vendor/infinix/X663/proprietary/etc/selinux/vendor_hwservice_contexts:% \
-        vendor/infinix/X663/proprietary/etc/selinux/vendor_seapp_contexts:% \
-        vendor/infinix/X663/proprietary/etc/selinux/vendor_service_contexts:% \
-        vendor/infinix/X663/proprietary/etc/selinux/vndservice_contexts:% \
-        vendor/infinix/X663/proprietary/etc/selinux/vendor_mac_permissions.xml:% \
+        vendor/infinix/X663/proprietary/etc/selinux/% \
         vendor/infinix/X663/proprietary/etc/fstab.mt6768:%,\
         $(call find-copy-subdir-files,*,vendor/infinix/X663/proprietary,$(TARGET_COPY_OUT_VENDOR)))
 
