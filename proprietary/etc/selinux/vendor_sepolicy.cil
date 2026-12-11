@@ -13872,3 +13872,8 @@
 (allow vendor_init_31_0 proc_battery_cmd (file (map open read setattr)))
 (allow hal_lineage_health_default proc_battery_cmd (dir (search)))
 (allow hal_lineage_health_default proc_battery_cmd (file (open read write getattr)))
+(allow hal_lineage_health_default sysfs_batteryinfo (dir (open read getattr search)))
+(allow hal_lineage_health_default sysfs_batteryinfo (file (open read getattr)))
+(typeattributeset hal_lineage_health_client (dumpstate))
+(allow hal_lineage_health_server dumpstate (fifo_file (write)))
+(allow hal_lineage_health_server dumpstate (fd (use)))
