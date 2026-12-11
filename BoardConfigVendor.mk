@@ -9,4 +9,5 @@ DEVICE_MANIFEST_FILE += \
         $(wildcard vendor/infinix/X663/proprietary/etc/vintf/manifest/*.xml))
 
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := \
-    $(abspath vendor/infinix/X663/vintf/compatibility_matrix.xml)
+    $(abspath vendor/infinix/X663/vintf/compatibility_matrix.xml) \
+    $(abspath vendor/lineage/config/device_framework_matrix.xml)
