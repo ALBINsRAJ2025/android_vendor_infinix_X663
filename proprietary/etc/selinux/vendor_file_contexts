@@ -1149,3 +1149,5 @@
 /sys/devices/platform/odm/odm:tran_battery_aging/ESTIMATE_RATE u:object_r:sysfs_aging_estimate_file:s0
 /sys/devices/platform/leds-mt65xx/leds/lcd-backlight/brightness u:object_r:sysfs_backlight_file:s0
 /sys/devices/platform/odm/odm:tran_battery_aging/AGING_CALCULATE u:object_r:sysfs_aging_calculate_file:s0
+
+/(vendor|system/vendor)/bin/hw/vendor\.lineage\.health-service\.default u:object_r:hal_lineage_health_default_exec:s0
